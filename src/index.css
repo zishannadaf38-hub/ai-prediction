@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #060b16;
+    color: #f1f5f9;
+    font-family: var(--font-sans);
+  }
+}
+
+/* MapLibre GL JS dark telemetry control overrides */
+.maplibregl-ctrl-group {
+  background-color: rgba(11, 19, 36, 0.92) !important;
+  border: 1px solid rgba(51, 65, 85, 0.85) !important;
+  border-radius: 0.5rem !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45) !important;
+}
+
+.maplibregl-ctrl-group button {
+  background-color: transparent !important;
+  border-color: rgba(51, 65, 85, 0.6) !important;
+}
+
+.maplibregl-ctrl-group button:hover {
+  background-color: rgba(30, 41, 59, 0.9) !important;
+}
+
+.maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  filter: invert(0.92) hue-rotate(180deg);
+}
+
+.maplibregl-ctrl-attrib {
+  background-color: rgba(6, 11, 22, 0.78) !important;
+  color: #94a3b8 !important;
+  font-size: 10px !important;
+  padding: 2px 6px !important;
+  border-top-left-radius: 0.375rem;
+}
+
+.maplibregl-ctrl-attrib a {
+  color: #67e8f9 !important;
+}
+
+.maplibregl-canvas {
+  outline: none;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TerraVision AI",
+  "description": "AI-Based Smart Land Transformation & Future Prediction System Using Satellite Imagery, MapLibre GL JS, and OpenStreetMap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
